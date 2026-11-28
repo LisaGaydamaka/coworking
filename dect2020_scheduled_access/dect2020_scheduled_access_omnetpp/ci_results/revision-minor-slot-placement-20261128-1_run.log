@@ -1,0 +1,1872 @@
+=== MINOR REVISION SLOT PLACEMENT: MinorSlot_D6_contiguous ===
+OMNeT++ Discrete Event Simulation  (C) 1992-2025 Andras Varga, OpenSim Ltd.
+Version: 6.3.0, build: 251110-bb3d6a4731, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Cmdenv...
+
+Loading NED files from ../src:  3
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #0...
+Scenario: $lambdaPerMs=0.08, $repetition=0
+Assigned runID=MinorSlot_D6_contiguous-0-20261128-18:49:50-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.1e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8403976   t=15009.931666666668   Elapsed: 0.648928s (0m 00s)
+     Speed:     ev/sec=1.29508e+07   simsec/sec=23130.8   ev/simsec=559.894
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15009.931666666668s, event #8403976
+
+Calling finish() at end of Run #0...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #1...
+Scenario: $lambdaPerMs=0.08, $repetition=1
+Assigned runID=MinorSlot_D6_contiguous-1-20261128-18:49:50-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8401191   t=15002.970416666668   Elapsed: 0.648088s (0m 00s)
+     Speed:     ev/sec=1.29632e+07   simsec/sec=23149.9   ev/simsec=559.969
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15002.970416666668s, event #8401191
+
+Calling finish() at end of Run #1...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #2...
+Scenario: $lambdaPerMs=0.08, $repetition=2
+Assigned runID=MinorSlot_D6_contiguous-2-20261128-18:49:51-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.7e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8387897   t=14969.740416666666   Elapsed: 0.639586s (0m 00s)
+     Speed:     ev/sec=1.3115e+07   simsec/sec=23406.2   ev/simsec=560.323
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=14969.740416666666s, event #8387897
+
+Calling finish() at end of Run #2...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #3...
+Scenario: $lambdaPerMs=0.08, $repetition=3
+Assigned runID=MinorSlot_D6_contiguous-3-20261128-18:49:51-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.3e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404480   t=15011.191666666668   Elapsed: 0.6382s (0m 00s)
+     Speed:     ev/sec=1.31696e+07   simsec/sec=23522.1   ev/simsec=559.881
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15011.191666666668s, event #8404480
+
+Calling finish() at end of Run #3...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #4...
+Scenario: $lambdaPerMs=0.08, $repetition=4
+Assigned runID=MinorSlot_D6_contiguous-4-20261128-18:49:52-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.5e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404135   t=15010.33125   Elapsed: 0.641445s (0m 00s)
+     Speed:     ev/sec=1.31025e+07   simsec/sec=23401.8   ev/simsec=559.89
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15010.33125s, event #8404135
+
+Calling finish() at end of Run #4...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #5...
+Scenario: $lambdaPerMs=0.08, $repetition=5
+Assigned runID=MinorSlot_D6_contiguous-5-20261128-18:49:53-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4.3e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404637   t=15011.580833333334   Elapsed: 0.652856s (0m 00s)
+     Speed:     ev/sec=1.28746e+07   simsec/sec=22995.4   ev/simsec=559.877
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15011.580833333334s, event #8404637
+
+Calling finish() at end of Run #5...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #6...
+Scenario: $lambdaPerMs=0.08, $repetition=6
+Assigned runID=MinorSlot_D6_contiguous-6-20261128-18:49:53-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8394997   t=14987.480833333334   Elapsed: 0.648918s (0m 00s)
+     Speed:     ev/sec=1.29371e+07   simsec/sec=23096.4   ev/simsec=560.134
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=14987.480833333334s, event #8394997
+
+Calling finish() at end of Run #6...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #7...
+Scenario: $lambdaPerMs=0.08, $repetition=7
+Assigned runID=MinorSlot_D6_contiguous-7-20261128-18:49:54-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.4e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8400944   t=15002.351666666668   Elapsed: 0.63668s (0m 00s)
+     Speed:     ev/sec=1.31955e+07   simsec/sec=23564.4   ev/simsec=559.975
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15002.351666666668s, event #8400944
+
+Calling finish() at end of Run #7...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #8...
+Scenario: $lambdaPerMs=0.08, $repetition=8
+Assigned runID=MinorSlot_D6_contiguous-8-20261128-18:49:55-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8395556   t=14988.88125   Elapsed: 0.634277s (0m 00s)
+     Speed:     ev/sec=1.32366e+07   simsec/sec=23631.7   ev/simsec=560.119
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=14988.88125s, event #8395556
+
+Calling finish() at end of Run #8...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #9...
+Scenario: $lambdaPerMs=0.08, $repetition=9
+Assigned runID=MinorSlot_D6_contiguous-9-20261128-18:49:55-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4.5e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8400809   t=15002.020416666666   Elapsed: 0.649789s (0m 00s)
+     Speed:     ev/sec=1.29294e+07   simsec/sec=23089.2   ev/simsec=559.979
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15002.020416666666s, event #8400809
+
+Calling finish() at end of Run #9...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #10...
+Scenario: $lambdaPerMs=0.2, $repetition=0
+Assigned runID=MinorSlot_D6_contiguous-10-20261128-18:49:56-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.8e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801601   t=6003.981250000002   Elapsed: 0.388332s (0m 00s)
+     Speed:     ev/sec=1.23657e+07   simsec/sec=15462.2   ev/simsec=799.736
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6003.981250000002s, event #4801601
+
+Calling finish() at end of Run #10...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #11...
+Scenario: $lambdaPerMs=0.2, $repetition=1
+Assigned runID=MinorSlot_D6_contiguous-11-20261128-18:49:56-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800480   t=6001.190833333334   Elapsed: 0.383114s (0m 00s)
+     Speed:     ev/sec=1.25304e+07   simsec/sec=15664.5   ev/simsec=799.921
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6001.190833333334s, event #4800480
+
+Calling finish() at end of Run #11...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #12...
+Scenario: $lambdaPerMs=0.2, $repetition=2
+Assigned runID=MinorSlot_D6_contiguous-12-20261128-18:49:57-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4795163   t=5987.900416666668   Elapsed: 0.382632s (0m 00s)
+     Speed:     ev/sec=1.25323e+07   simsec/sec=15649.6   ev/simsec=800.809
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=5987.900416666668s, event #4795163
+
+Calling finish() at end of Run #12...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #13...
+Scenario: $lambdaPerMs=0.2, $repetition=3
+Assigned runID=MinorSlot_D6_contiguous-13-20261128-18:49:57-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801793   t=6004.480416666668   Elapsed: 0.387881s (0m 00s)
+     Speed:     ev/sec=1.23798e+07   simsec/sec=15480.5   ev/simsec=799.702
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6004.480416666668s, event #4801793
+
+Calling finish() at end of Run #13...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #14...
+Scenario: $lambdaPerMs=0.2, $repetition=4
+Assigned runID=MinorSlot_D6_contiguous-14-20261128-18:49:58-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801658   t=6004.140416666668   Elapsed: 0.382049s (0m 00s)
+     Speed:     ev/sec=1.25684e+07   simsec/sec=15715.9   ev/simsec=799.725
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6004.140416666668s, event #4801658
+
+Calling finish() at end of Run #14...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #15...
+Scenario: $lambdaPerMs=0.2, $repetition=5
+Assigned runID=MinorSlot_D6_contiguous-15-20261128-18:49:58-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801858   t=6004.63125   Elapsed: 0.382292s (0m 00s)
+     Speed:     ev/sec=1.25609e+07   simsec/sec=15707.2   ev/simsec=799.692
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6004.63125s, event #4801858
+
+Calling finish() at end of Run #15...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #16...
+Scenario: $lambdaPerMs=0.2, $repetition=6
+Assigned runID=MinorSlot_D6_contiguous-16-20261128-18:49:58-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.9e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4798008   t=5995.000833333334   Elapsed: 0.381991s (0m 00s)
+     Speed:     ev/sec=1.25616e+07   simsec/sec=15695.4   ev/simsec=800.335
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=5995.000833333334s, event #4798008
+
+Calling finish() at end of Run #16...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #17...
+Scenario: $lambdaPerMs=0.2, $repetition=7
+Assigned runID=MinorSlot_D6_contiguous-17-20261128-18:49:59-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 5e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800385   t=6000.950416666668   Elapsed: 0.384079s (0m 00s)
+     Speed:     ev/sec=1.24987e+07   simsec/sec=15624.6   ev/simsec=799.938
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6000.950416666668s, event #4800385
+
+Calling finish() at end of Run #17...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #18...
+Scenario: $lambdaPerMs=0.2, $repetition=8
+Assigned runID=MinorSlot_D6_contiguous-18-20261128-18:49:59-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4798230   t=5995.561250000002   Elapsed: 0.386719s (0m 00s)
+     Speed:     ev/sec=1.24077e+07   simsec/sec=15503.9   ev/simsec=800.297
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=5995.561250000002s, event #4798230
+
+Calling finish() at end of Run #18...
+
+Preparing for running configuration MinorSlot_D6_contiguous, run #19...
+Scenario: $lambdaPerMs=0.2, $repetition=9
+Assigned runID=MinorSlot_D6_contiguous-19-20261128-18:49:59-76
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.4e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800325   t=6000.810416666668   Elapsed: 0.387444s (0m 00s)
+     Speed:     ev/sec=1.23906e+07   simsec/sec=15489.3   ev/simsec=799.946
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6000.810416666668s, event #4800325
+
+Calling finish() at end of Run #19...
+
+Run statistics: total 20, successful 20
+
+End.
+=== MINOR REVISION SLOT PLACEMENT: MinorSlot_D6_distributed ===
+OMNeT++ Discrete Event Simulation  (C) 1992-2025 Andras Varga, OpenSim Ltd.
+Version: 6.3.0, build: 251110-bb3d6a4731, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Cmdenv...
+
+Loading NED files from ../src:  3
+
+Preparing for running configuration MinorSlot_D6_distributed, run #0...
+Scenario: $lambdaPerMs=0.08, $repetition=0
+Assigned runID=MinorSlot_D6_distributed-0-20261128-18:50:00-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.1e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8403974   t=15009.932916666666   Elapsed: 0.632291s (0m 00s)
+     Speed:     ev/sec=1.32915e+07   simsec/sec=23739.4   ev/simsec=559.894
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15009.932916666666s, event #8403974
+
+Calling finish() at end of Run #0...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #1...
+Scenario: $lambdaPerMs=0.08, $repetition=1
+Assigned runID=MinorSlot_D6_distributed-1-20261128-18:50:00-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8401185   t=15002.960416666666   Elapsed: 0.632444s (0m 00s)
+     Speed:     ev/sec=1.32839e+07   simsec/sec=23722.5   ev/simsec=559.968
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15002.960416666666s, event #8401185
+
+Calling finish() at end of Run #1...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #2...
+Scenario: $lambdaPerMs=0.08, $repetition=2
+Assigned runID=MinorSlot_D6_distributed-2-20261128-18:50:01-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8387895   t=14969.735416666666   Elapsed: 0.633658s (0m 00s)
+     Speed:     ev/sec=1.32374e+07   simsec/sec=23624.6   ev/simsec=560.324
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=14969.735416666666s, event #8387895
+
+Calling finish() at end of Run #2...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #3...
+Scenario: $lambdaPerMs=0.08, $repetition=3
+Assigned runID=MinorSlot_D6_distributed-3-20261128-18:50:02-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404478   t=15011.192916666666   Elapsed: 0.644707s (0m 00s)
+     Speed:     ev/sec=1.30368e+07   simsec/sec=23285   ev/simsec=559.881
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15011.192916666666s, event #8404478
+
+Calling finish() at end of Run #3...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #4...
+Scenario: $lambdaPerMs=0.08, $repetition=4
+Assigned runID=MinorSlot_D6_distributed-4-20261128-18:50:02-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404134   t=15010.332916666666   Elapsed: 0.629262s (0m 00s)
+     Speed:     ev/sec=1.33557e+07   simsec/sec=23854.1   ev/simsec=559.89
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15010.332916666666s, event #8404134
+
+Calling finish() at end of Run #4...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #5...
+Scenario: $lambdaPerMs=0.08, $repetition=5
+Assigned runID=MinorSlot_D6_distributed-5-20261128-18:50:03-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.1e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404632   t=15011.575416666666   Elapsed: 0.634174s (0m 00s)
+     Speed:     ev/sec=1.32534e+07   simsec/sec=23672   ev/simsec=559.877
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15011.575416666666s, event #8404632
+
+Calling finish() at end of Run #5...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #6...
+Scenario: $lambdaPerMs=0.08, $repetition=6
+Assigned runID=MinorSlot_D6_distributed-6-20261128-18:50:04-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4.7e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8394996   t=14987.480416666666   Elapsed: 0.628402s (0m 00s)
+     Speed:     ev/sec=1.33604e+07   simsec/sec=23852.1   ev/simsec=560.134
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=14987.480416666666s, event #8394996
+
+Calling finish() at end of Run #6...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #7...
+Scenario: $lambdaPerMs=0.08, $repetition=7
+Assigned runID=MinorSlot_D6_distributed-7-20261128-18:50:04-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8400942   t=15002.352916666666   Elapsed: 0.631279s (0m 00s)
+     Speed:     ev/sec=1.3308e+07   simsec/sec=23765.3   ev/simsec=559.975
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15002.352916666666s, event #8400942
+
+Calling finish() at end of Run #7...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #8...
+Scenario: $lambdaPerMs=0.08, $repetition=8
+Assigned runID=MinorSlot_D6_distributed-8-20261128-18:50:05-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.7e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8395557   t=14988.885416666668   Elapsed: 0.627855s (0m 00s)
+     Speed:     ev/sec=1.33725e+07   simsec/sec=23874.3   ev/simsec=560.119
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=14988.885416666668s, event #8395557
+
+Calling finish() at end of Run #8...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #9...
+Scenario: $lambdaPerMs=0.08, $repetition=9
+Assigned runID=MinorSlot_D6_distributed-9-20261128-18:50:06-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.4e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8400806   t=15002.012916666666   Elapsed: 0.630914s (0m 00s)
+     Speed:     ev/sec=1.33159e+07   simsec/sec=23779.2   ev/simsec=559.979
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=15002.012916666666s, event #8400806
+
+Calling finish() at end of Run #9...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #10...
+Scenario: $lambdaPerMs=0.2, $repetition=0
+Assigned runID=MinorSlot_D6_distributed-10-20261128-18:50:06-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801594   t=6003.975416666668   Elapsed: 0.384908s (0m 00s)
+     Speed:     ev/sec=1.24749e+07   simsec/sec=15598.8   ev/simsec=799.736
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6003.975416666668s, event #4801594
+
+Calling finish() at end of Run #10...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #11...
+Scenario: $lambdaPerMs=0.2, $repetition=1
+Assigned runID=MinorSlot_D6_distributed-11-20261128-18:50:07-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.3e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800478   t=6001.187916666668   Elapsed: 0.390912s (0m 00s)
+     Speed:     ev/sec=1.2281e+07   simsec/sec=15352.8   ev/simsec=799.921
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6001.187916666668s, event #4800478
+
+Calling finish() at end of Run #11...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #12...
+Scenario: $lambdaPerMs=0.2, $repetition=2
+Assigned runID=MinorSlot_D6_distributed-12-20261128-18:50:07-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.4e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4795159   t=5987.895416666668   Elapsed: 0.387031s (0m 00s)
+     Speed:     ev/sec=1.23905e+07   simsec/sec=15472.5   ev/simsec=800.809
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=5987.895416666668s, event #4795159
+
+Calling finish() at end of Run #12...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #13...
+Scenario: $lambdaPerMs=0.2, $repetition=3
+Assigned runID=MinorSlot_D6_distributed-13-20261128-18:50:07-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801792   t=6004.477916666668   Elapsed: 0.38813s (0m 00s)
+     Speed:     ev/sec=1.23718e+07   simsec/sec=15470.5   ev/simsec=799.702
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6004.477916666668s, event #4801792
+
+Calling finish() at end of Run #13...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #14...
+Scenario: $lambdaPerMs=0.2, $repetition=4
+Assigned runID=MinorSlot_D6_distributed-14-20261128-18:50:08-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801671   t=6004.165416666668   Elapsed: 0.38835s (0m 00s)
+     Speed:     ev/sec=1.23645e+07   simsec/sec=15461   ev/simsec=799.723
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6004.165416666668s, event #4801671
+
+Calling finish() at end of Run #14...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #15...
+Scenario: $lambdaPerMs=0.2, $repetition=5
+Assigned runID=MinorSlot_D6_distributed-15-20261128-18:50:08-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801857   t=6004.632916666666   Elapsed: 0.391621s (0m 00s)
+     Speed:     ev/sec=1.22617e+07   simsec/sec=15333   ev/simsec=799.692
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6004.632916666666s, event #4801857
+
+Calling finish() at end of Run #15...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #16...
+Scenario: $lambdaPerMs=0.2, $repetition=6
+Assigned runID=MinorSlot_D6_distributed-16-20261128-18:50:09-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.8e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4798003   t=5994.995416666668   Elapsed: 0.395293s (0m 00s)
+     Speed:     ev/sec=1.21388e+07   simsec/sec=15167.1   ev/simsec=800.335
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=5994.995416666668s, event #4798003
+
+Calling finish() at end of Run #16...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #17...
+Scenario: $lambdaPerMs=0.2, $repetition=7
+Assigned runID=MinorSlot_D6_distributed-17-20261128-18:50:09-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800381   t=6000.945416666668   Elapsed: 0.388912s (0m 00s)
+     Speed:     ev/sec=1.23433e+07   simsec/sec=15430.4   ev/simsec=799.938
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6000.945416666668s, event #4800381
+
+Calling finish() at end of Run #17...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #18...
+Scenario: $lambdaPerMs=0.2, $repetition=8
+Assigned runID=MinorSlot_D6_distributed-18-20261128-18:50:09-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4798227   t=5995.557916666668   Elapsed: 0.384959s (0m 00s)
+     Speed:     ev/sec=1.24644e+07   simsec/sec=15574.8   ev/simsec=800.297
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=5995.557916666668s, event #4798227
+
+Calling finish() at end of Run #18...
+
+Preparing for running configuration MinorSlot_D6_distributed, run #19...
+Scenario: $lambdaPerMs=0.2, $repetition=9
+Assigned runID=MinorSlot_D6_distributed-19-20261128-18:50:10-77
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3.1e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800323   t=6000.805416666668   Elapsed: 0.39808s (0m 00s)
+     Speed:     ev/sec=1.20597e+07   simsec/sec=15075.7   ev/simsec=799.947
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=6000.805416666668s, event #4800323
+
+Calling finish() at end of Run #19...
+
+Run statistics: total 20, successful 20
+
+End.
+=== MINOR REVISION SLOT PLACEMENT: MinorSlot_D10_contiguous ===
+OMNeT++ Discrete Event Simulation  (C) 1992-2025 Andras Varga, OpenSim Ltd.
+Version: 6.3.0, build: 251110-bb3d6a4731, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Cmdenv...
+
+Loading NED files from ../src:  3
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #0...
+Scenario: $lambdaPerMs=0.04, $repetition=0
+Assigned runID=MinorSlot_D10_contiguous-0-20261128-18:50:10-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.1e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8403975   t=30019.870416666664   Elapsed: 0.66614s (0m 00s)
+     Speed:     ev/sec=1.26162e+07   simsec/sec=45066.2   ev/simsec=279.947
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30019.870416666664s, event #8403975
+
+Calling finish() at end of Run #0...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #1...
+Scenario: $lambdaPerMs=0.04, $repetition=1
+Assigned runID=MinorSlot_D10_contiguous-1-20261128-18:50:11-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.3e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8401185   t=30005.920416666668   Elapsed: 0.610297s (0m 00s)
+     Speed:     ev/sec=1.37663e+07   simsec/sec=49168.3   ev/simsec=279.984
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30005.920416666668s, event #8401185
+
+Calling finish() at end of Run #1...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #2...
+Scenario: $lambdaPerMs=0.04, $repetition=2
+Assigned runID=MinorSlot_D10_contiguous-2-20261128-18:50:11-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8387895   t=29939.470416666668   Elapsed: 0.613595s (0m 00s)
+     Speed:     ev/sec=1.36702e+07   simsec/sec=48794.1   ev/simsec=280.162
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=29939.470416666668s, event #8387895
+
+Calling finish() at end of Run #2...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #3...
+Scenario: $lambdaPerMs=0.04, $repetition=3
+Assigned runID=MinorSlot_D10_contiguous-3-20261128-18:50:12-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404479   t=30022.390416666664   Elapsed: 0.609854s (0m 00s)
+     Speed:     ev/sec=1.37813e+07   simsec/sec=49229.3   ev/simsec=279.94
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30022.390416666664s, event #8404479
+
+Calling finish() at end of Run #3...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #4...
+Scenario: $lambdaPerMs=0.04, $repetition=4
+Assigned runID=MinorSlot_D10_contiguous-4-20261128-18:50:13-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.9e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404135   t=30020.670416666668   Elapsed: 0.626352s (0m 00s)
+     Speed:     ev/sec=1.34183e+07   simsec/sec=47931.9   ev/simsec=279.945
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30020.670416666668s, event #8404135
+
+Calling finish() at end of Run #4...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #5...
+Scenario: $lambdaPerMs=0.04, $repetition=5
+Assigned runID=MinorSlot_D10_contiguous-5-20261128-18:50:13-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.1e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404632   t=30023.150416666668   Elapsed: 0.615468s (0m 00s)
+     Speed:     ev/sec=1.36562e+07   simsec/sec=48782.9   ev/simsec=279.938
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30023.150416666668s, event #8404632
+
+Calling finish() at end of Run #5...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #6...
+Scenario: $lambdaPerMs=0.04, $repetition=6
+Assigned runID=MinorSlot_D10_contiguous-6-20261128-18:50:14-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8394997   t=29974.960833333332   Elapsed: 0.616969s (0m 00s)
+     Speed:     ev/sec=1.3607e+07   simsec/sec=48584.7   ev/simsec=280.067
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=29974.960833333332s, event #8394997
+
+Calling finish() at end of Run #6...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #7...
+Scenario: $lambdaPerMs=0.04, $repetition=7
+Assigned runID=MinorSlot_D10_contiguous-7-20261128-18:50:14-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.8e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8400944   t=30004.710416666664   Elapsed: 0.612985s (0m 00s)
+     Speed:     ev/sec=1.37057e+07   simsec/sec=48951.1   ev/simsec=279.988
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30004.710416666664s, event #8400944
+
+Calling finish() at end of Run #7...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #8...
+Scenario: $lambdaPerMs=0.04, $repetition=8
+Assigned runID=MinorSlot_D10_contiguous-8-20261128-18:50:15-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 5e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8395558   t=29977.770833333332   Elapsed: 0.613678s (0m 00s)
+     Speed:     ev/sec=1.36809e+07   simsec/sec=48850   ev/simsec=280.059
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=29977.770833333332s, event #8395558
+
+Calling finish() at end of Run #8...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #9...
+Scenario: $lambdaPerMs=0.04, $repetition=9
+Assigned runID=MinorSlot_D10_contiguous-9-20261128-18:50:16-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8400807   t=30004.030416666664   Elapsed: 0.614201s (0m 00s)
+     Speed:     ev/sec=1.36778e+07   simsec/sec=48851   ev/simsec=279.989
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30004.030416666664s, event #8400807
+
+Calling finish() at end of Run #9...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #10...
+Scenario: $lambdaPerMs=0.1, $repetition=0
+Assigned runID=MinorSlot_D10_contiguous-10-20261128-18:50:16-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801595   t=12007.950833333334   Elapsed: 0.373008s (0m 00s)
+     Speed:     ev/sec=1.28729e+07   simsec/sec=32192.8   ev/simsec=399.868
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12007.950833333334s, event #4801595
+
+Calling finish() at end of Run #10...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #11...
+Scenario: $lambdaPerMs=0.1, $repetition=1
+Assigned runID=MinorSlot_D10_contiguous-11-20261128-18:50:17-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800478   t=12002.370833333334   Elapsed: 0.371978s (0m 00s)
+     Speed:     ev/sec=1.29054e+07   simsec/sec=32266.7   ev/simsec=399.961
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12002.370833333334s, event #4800478
+
+Calling finish() at end of Run #11...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #12...
+Scenario: $lambdaPerMs=0.1, $repetition=2
+Assigned runID=MinorSlot_D10_contiguous-12-20261128-18:50:17-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.3e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4795160   t=11975.790833333334   Elapsed: 0.372972s (0m 00s)
+     Speed:     ev/sec=1.28574e+07   simsec/sec=32111.2   ev/simsec=400.404
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=11975.790833333334s, event #4795160
+
+Calling finish() at end of Run #12...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #13...
+Scenario: $lambdaPerMs=0.1, $repetition=3
+Assigned runID=MinorSlot_D10_contiguous-13-20261128-18:50:17-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801793   t=12008.960416666666   Elapsed: 0.375028s (0m 00s)
+     Speed:     ev/sec=1.28041e+07   simsec/sec=32022.1   ev/simsec=399.851
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12008.960416666666s, event #4801793
+
+Calling finish() at end of Run #13...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #14...
+Scenario: $lambdaPerMs=0.1, $repetition=4
+Assigned runID=MinorSlot_D10_contiguous-14-20261128-18:50:18-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801655   t=12008.270416666666   Elapsed: 0.37425s (0m 00s)
+     Speed:     ev/sec=1.28303e+07   simsec/sec=32086.9   ev/simsec=399.862
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12008.270416666666s, event #4801655
+
+Calling finish() at end of Run #14...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #15...
+Scenario: $lambdaPerMs=0.1, $repetition=5
+Assigned runID=MinorSlot_D10_contiguous-15-20261128-18:50:18-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801859   t=12009.270416666666   Elapsed: 0.373392s (0m 00s)
+     Speed:     ev/sec=1.28603e+07   simsec/sec=32163.1   ev/simsec=399.846
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12009.270416666666s, event #4801859
+
+Calling finish() at end of Run #15...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #16...
+Scenario: $lambdaPerMs=0.1, $repetition=6
+Assigned runID=MinorSlot_D10_contiguous-16-20261128-18:50:19-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4798007   t=11990.000416666666   Elapsed: 0.374359s (0m 00s)
+     Speed:     ev/sec=1.28168e+07   simsec/sec=32028.6   ev/simsec=400.167
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=11990.000416666666s, event #4798007
+
+Calling finish() at end of Run #16...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #17...
+Scenario: $lambdaPerMs=0.1, $repetition=7
+Assigned runID=MinorSlot_D10_contiguous-17-20261128-18:50:19-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800382   t=12001.890833333332   Elapsed: 0.373629s (0m 00s)
+     Speed:     ev/sec=1.28482e+07   simsec/sec=32123.1   ev/simsec=399.969
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12001.890833333332s, event #4800382
+
+Calling finish() at end of Run #17...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #18...
+Scenario: $lambdaPerMs=0.1, $repetition=8
+Assigned runID=MinorSlot_D10_contiguous-18-20261128-18:50:19-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.9e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4798228   t=11991.120416666666   Elapsed: 0.373584s (0m 00s)
+     Speed:     ev/sec=1.28449e+07   simsec/sec=32100.3   ev/simsec=400.148
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=11991.120416666666s, event #4798228
+
+Calling finish() at end of Run #18...
+
+Preparing for running configuration MinorSlot_D10_contiguous, run #19...
+Scenario: $lambdaPerMs=0.1, $repetition=9
+Assigned runID=MinorSlot_D10_contiguous-19-20261128-18:50:20-78
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.1e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800323   t=12001.610416666666   Elapsed: 0.374616s (0m 00s)
+     Speed:     ev/sec=1.28148e+07   simsec/sec=32039.2   ev/simsec=399.973
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12001.610416666666s, event #4800323
+
+Calling finish() at end of Run #19...
+
+Run statistics: total 20, successful 20
+
+End.
+=== MINOR REVISION SLOT PLACEMENT: MinorSlot_D10_distributed ===
+OMNeT++ Discrete Event Simulation  (C) 1992-2025 Andras Varga, OpenSim Ltd.
+Version: 6.3.0, build: 251110-bb3d6a4731, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Cmdenv...
+
+Loading NED files from ../src:  3
+
+Preparing for running configuration MinorSlot_D10_distributed, run #0...
+Scenario: $lambdaPerMs=0.04, $repetition=0
+Assigned runID=MinorSlot_D10_distributed-0-20261128-18:50:20-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3.1e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8403974   t=30019.865416666668   Elapsed: 0.601228s (0m 00s)
+     Speed:     ev/sec=1.39787e+07   simsec/sec=49933.5   ev/simsec=279.947
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30019.865416666668s, event #8403974
+
+Calling finish() at end of Run #0...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #1...
+Scenario: $lambdaPerMs=0.04, $repetition=1
+Assigned runID=MinorSlot_D10_distributed-1-20261128-18:50:21-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 5e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8401185   t=30005.920416666668   Elapsed: 0.604618s (0m 00s)
+     Speed:     ev/sec=1.38952e+07   simsec/sec=49628.6   ev/simsec=279.984
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30005.920416666668s, event #8401185
+
+Calling finish() at end of Run #1...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #2...
+Scenario: $lambdaPerMs=0.04, $repetition=2
+Assigned runID=MinorSlot_D10_distributed-2-20261128-18:50:21-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8387895   t=29939.470416666668   Elapsed: 0.604016s (0m 00s)
+     Speed:     ev/sec=1.3887e+07   simsec/sec=49567.8   ev/simsec=280.162
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=29939.470416666668s, event #8387895
+
+Calling finish() at end of Run #2...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #3...
+Scenario: $lambdaPerMs=0.04, $repetition=3
+Assigned runID=MinorSlot_D10_distributed-3-20261128-18:50:22-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.4e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404478   t=30022.385416666668   Elapsed: 0.622532s (0m 00s)
+     Speed:     ev/sec=1.35011e+07   simsec/sec=48228.4   ev/simsec=279.94
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30022.385416666668s, event #8404478
+
+Calling finish() at end of Run #3...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #4...
+Scenario: $lambdaPerMs=0.04, $repetition=4
+Assigned runID=MinorSlot_D10_distributed-4-20261128-18:50:22-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.3e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404134   t=30020.665416666668   Elapsed: 0.604215s (0m 00s)
+     Speed:     ev/sec=1.39098e+07   simsec/sec=49687.6   ev/simsec=279.945
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30020.665416666668s, event #8404134
+
+Calling finish() at end of Run #4...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #5...
+Scenario: $lambdaPerMs=0.04, $repetition=5
+Assigned runID=MinorSlot_D10_distributed-5-20261128-18:50:23-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.7e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404632   t=30023.150416666668   Elapsed: 0.603936s (0m 00s)
+     Speed:     ev/sec=1.39171e+07   simsec/sec=49714.9   ev/simsec=279.938
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30023.150416666668s, event #8404632
+
+Calling finish() at end of Run #5...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #6...
+Scenario: $lambdaPerMs=0.04, $repetition=6
+Assigned runID=MinorSlot_D10_distributed-6-20261128-18:50:24-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.4e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8394996   t=29974.960416666664   Elapsed: 0.60161s (0m 00s)
+     Speed:     ev/sec=1.39546e+07   simsec/sec=49826   ev/simsec=280.067
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=29974.960416666664s, event #8394996
+
+Calling finish() at end of Run #6...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #7...
+Scenario: $lambdaPerMs=0.04, $repetition=7
+Assigned runID=MinorSlot_D10_distributed-7-20261128-18:50:24-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.9e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8400942   t=30004.705416666668   Elapsed: 0.600941s (0m 00s)
+     Speed:     ev/sec=1.39802e+07   simsec/sec=49931.4   ev/simsec=279.987
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30004.705416666668s, event #8400942
+
+Calling finish() at end of Run #7...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #8...
+Scenario: $lambdaPerMs=0.04, $repetition=8
+Assigned runID=MinorSlot_D10_distributed-8-20261128-18:50:25-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.6e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8395557   t=29977.770416666668   Elapsed: 0.607447s (0m 00s)
+     Speed:     ev/sec=1.38217e+07   simsec/sec=49352.8   ev/simsec=280.059
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=29977.770416666668s, event #8395557
+
+Calling finish() at end of Run #8...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #9...
+Scenario: $lambdaPerMs=0.04, $repetition=9
+Assigned runID=MinorSlot_D10_distributed-9-20261128-18:50:26-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8400806   t=30004.025416666668   Elapsed: 0.607282s (0m 00s)
+     Speed:     ev/sec=1.38336e+07   simsec/sec=49407.6   ev/simsec=279.989
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=30004.025416666668s, event #8400806
+
+Calling finish() at end of Run #9...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #10...
+Scenario: $lambdaPerMs=0.1, $repetition=0
+Assigned runID=MinorSlot_D10_distributed-10-20261128-18:50:26-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.4e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801590   t=12007.945416666668   Elapsed: 0.375923s (0m 00s)
+     Speed:     ev/sec=1.27737e+07   simsec/sec=31944.9   ev/simsec=399.868
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12007.945416666668s, event #4801590
+
+Calling finish() at end of Run #10...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #11...
+Scenario: $lambdaPerMs=0.1, $repetition=1
+Assigned runID=MinorSlot_D10_distributed-11-20261128-18:50:26-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.4e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800478   t=12002.375416666668   Elapsed: 0.377425s (0m 00s)
+     Speed:     ev/sec=1.27199e+07   simsec/sec=31803   ev/simsec=399.961
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12002.375416666668s, event #4800478
+
+Calling finish() at end of Run #11...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #12...
+Scenario: $lambdaPerMs=0.1, $repetition=2
+Assigned runID=MinorSlot_D10_distributed-12-20261128-18:50:27-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4795159   t=11975.790416666666   Elapsed: 0.376957s (0m 00s)
+     Speed:     ev/sec=1.27209e+07   simsec/sec=31770.2   ev/simsec=400.404
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=11975.790416666666s, event #4795159
+
+Calling finish() at end of Run #12...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #13...
+Scenario: $lambdaPerMs=0.1, $repetition=3
+Assigned runID=MinorSlot_D10_distributed-13-20261128-18:50:27-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.5e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801792   t=12008.955416666668   Elapsed: 0.380358s (0m 00s)
+     Speed:     ev/sec=1.26254e+07   simsec/sec=31575.2   ev/simsec=399.851
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12008.955416666668s, event #4801792
+
+Calling finish() at end of Run #13...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #14...
+Scenario: $lambdaPerMs=0.1, $repetition=4
+Assigned runID=MinorSlot_D10_distributed-14-20261128-18:50:28-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801671   t=12008.330416666666   Elapsed: 0.379266s (0m 00s)
+     Speed:     ev/sec=1.26607e+07   simsec/sec=31662.6   ev/simsec=399.862
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12008.330416666666s, event #4801671
+
+Calling finish() at end of Run #14...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #15...
+Scenario: $lambdaPerMs=0.1, $repetition=5
+Assigned runID=MinorSlot_D10_distributed-15-20261128-18:50:28-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801857   t=12009.265416666668   Elapsed: 0.377592s (0m 00s)
+     Speed:     ev/sec=1.27173e+07   simsec/sec=31805.5   ev/simsec=399.846
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12009.265416666668s, event #4801857
+
+Calling finish() at end of Run #15...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #16...
+Scenario: $lambdaPerMs=0.1, $repetition=6
+Assigned runID=MinorSlot_D10_distributed-16-20261128-18:50:28-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 5e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4798003   t=11989.990416666666   Elapsed: 0.380794s (0m 00s)
+     Speed:     ev/sec=1.26003e+07   simsec/sec=31487.6   ev/simsec=400.167
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=11989.990416666666s, event #4798003
+
+Calling finish() at end of Run #16...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #17...
+Scenario: $lambdaPerMs=0.1, $repetition=7
+Assigned runID=MinorSlot_D10_distributed-17-20261128-18:50:29-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800381   t=12001.890416666666   Elapsed: 0.37785s (0m 00s)
+     Speed:     ev/sec=1.27047e+07   simsec/sec=31764.2   ev/simsec=399.969
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12001.890416666666s, event #4800381
+
+Calling finish() at end of Run #17...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #18...
+Scenario: $lambdaPerMs=0.1, $repetition=8
+Assigned runID=MinorSlot_D10_distributed-18-20261128-18:50:29-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4798227   t=11991.115416666668   Elapsed: 0.377345s (0m 00s)
+     Speed:     ev/sec=1.2716e+07   simsec/sec=31778.1   ev/simsec=400.149
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=11991.115416666668s, event #4798227
+
+Calling finish() at end of Run #18...
+
+Preparing for running configuration MinorSlot_D10_distributed, run #19...
+Scenario: $lambdaPerMs=0.1, $repetition=9
+Assigned runID=MinorSlot_D10_distributed-19-20261128-18:50:30-79
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3.5e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800323   t=12001.610416666666   Elapsed: 0.377083s (0m 00s)
+     Speed:     ev/sec=1.27314e+07   simsec/sec=31830.5   ev/simsec=399.973
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=12001.610416666666s, event #4800323
+
+Calling finish() at end of Run #19...
+
+Run statistics: total 20, successful 20
+
+End.
+=== MINOR REVISION SLOT PLACEMENT: MinorSlot_D20_contiguous ===
+OMNeT++ Discrete Event Simulation  (C) 1992-2025 Andras Varga, OpenSim Ltd.
+Version: 6.3.0, build: 251110-bb3d6a4731, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Cmdenv...
+
+Loading NED files from ../src:  3
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #0...
+Scenario: $lambdaPerMs=0.02, $repetition=0
+Assigned runID=MinorSlot_D20_contiguous-0-20261128-18:50:30-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.3e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8403974   t=60039.730416666672   Elapsed: 0.636369s (0m 00s)
+     Speed:     ev/sec=1.32064e+07   simsec/sec=94349.1   ev/simsec=139.974
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=60039.730416666672s, event #8403974
+
+Calling finish() at end of Run #0...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #1...
+Scenario: $lambdaPerMs=0.02, $repetition=1
+Assigned runID=MinorSlot_D20_contiguous-1-20261128-18:50:31-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.4e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8401185   t=60011.840416666672   Elapsed: 0.644773s (0m 00s)
+     Speed:     ev/sec=1.30302e+07   simsec/sec=93078.3   ev/simsec=139.992
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=60011.840416666672s, event #8401185
+
+Calling finish() at end of Run #1...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #2...
+Scenario: $lambdaPerMs=0.02, $repetition=2
+Assigned runID=MinorSlot_D20_contiguous-2-20261128-18:50:31-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 5e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8387895   t=59878.940416666672   Elapsed: 0.651103s (0m 00s)
+     Speed:     ev/sec=1.28828e+07   simsec/sec=91966.7   ev/simsec=140.081
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=59878.940416666672s, event #8387895
+
+Calling finish() at end of Run #2...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #3...
+Scenario: $lambdaPerMs=0.02, $repetition=3
+Assigned runID=MinorSlot_D20_contiguous-3-20261128-18:50:32-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 5e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404478   t=60044.770416666672   Elapsed: 0.646183s (0m 00s)
+     Speed:     ev/sec=1.30065e+07   simsec/sec=92923.4   ev/simsec=139.97
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=60044.770416666672s, event #8404478
+
+Calling finish() at end of Run #3...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #4...
+Scenario: $lambdaPerMs=0.02, $repetition=4
+Assigned runID=MinorSlot_D20_contiguous-4-20261128-18:50:33-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404134   t=60041.330416666672   Elapsed: 0.656578s (0m 00s)
+     Speed:     ev/sec=1.28e+07   simsec/sec=91446.8   ev/simsec=139.972
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=60041.330416666672s, event #8404134
+
+Calling finish() at end of Run #4...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #5...
+Scenario: $lambdaPerMs=0.02, $repetition=5
+Assigned runID=MinorSlot_D20_contiguous-5-20261128-18:50:33-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.9e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8404632   t=60046.300416666672   Elapsed: 0.650167s (0m 00s)
+     Speed:     ev/sec=1.29275e+07   simsec/sec=92359.5   ev/simsec=139.969
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=60046.300416666672s, event #8404632
+
+Calling finish() at end of Run #5...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #6...
+Scenario: $lambdaPerMs=0.02, $repetition=6
+Assigned runID=MinorSlot_D20_contiguous-6-20261128-18:50:34-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8394995   t=59949.920416666664   Elapsed: 0.646294s (0m 00s)
+     Speed:     ev/sec=1.29896e+07   simsec/sec=92760.5   ev/simsec=140.033
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=59949.920416666664s, event #8394995
+
+Calling finish() at end of Run #6...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #7...
+Scenario: $lambdaPerMs=0.02, $repetition=7
+Assigned runID=MinorSlot_D20_contiguous-7-20261128-18:50:34-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8400942   t=60009.410416666672   Elapsed: 0.654384s (0m 00s)
+     Speed:     ev/sec=1.28381e+07   simsec/sec=91704.5   ev/simsec=139.994
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=60009.410416666672s, event #8400942
+
+Calling finish() at end of Run #7...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #8...
+Scenario: $lambdaPerMs=0.02, $repetition=8
+Assigned runID=MinorSlot_D20_contiguous-8-20261128-18:50:35-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8395557   t=59955.540416666672   Elapsed: 0.675032s (0m 00s)
+     Speed:     ev/sec=1.24374e+07   simsec/sec=88819.6   ev/simsec=140.03
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=59955.540416666672s, event #8395557
+
+Calling finish() at end of Run #8...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #9...
+Scenario: $lambdaPerMs=0.02, $repetition=9
+Assigned runID=MinorSlot_D20_contiguous-9-20261128-18:50:36-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.6e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #8400806   t=60008.050416666672   Elapsed: 0.653669s (0m 00s)
+     Speed:     ev/sec=1.28524e+07   simsec/sec=91806.1   ev/simsec=139.995
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=60008.050416666672s, event #8400806
+
+Calling finish() at end of Run #9...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #10...
+Scenario: $lambdaPerMs=0.05, $repetition=0
+Assigned runID=MinorSlot_D20_contiguous-10-20261128-18:50:36-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801590   t=24015.890416666664   Elapsed: 0.416894s (0m 00s)
+     Speed:     ev/sec=1.15177e+07   simsec/sec=57607.5   ev/simsec=199.934
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=24015.890416666664s, event #4801590
+
+Calling finish() at end of Run #10...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #11...
+Scenario: $lambdaPerMs=0.05, $repetition=1
+Assigned runID=MinorSlot_D20_contiguous-11-20261128-18:50:37-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800478   t=24004.750416666664   Elapsed: 0.417455s (0m 00s)
+     Speed:     ev/sec=1.14995e+07   simsec/sec=57503.3   ev/simsec=199.98
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=24004.750416666664s, event #4800478
+
+Calling finish() at end of Run #11...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #12...
+Scenario: $lambdaPerMs=0.05, $repetition=2
+Assigned runID=MinorSlot_D20_contiguous-12-20261128-18:50:37-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 6e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4795159   t=23951.580416666668   Elapsed: 0.428431s (0m 00s)
+     Speed:     ev/sec=1.11925e+07   simsec/sec=55906.1   ev/simsec=200.202
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=23951.580416666668s, event #4795159
+
+Calling finish() at end of Run #12...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #13...
+Scenario: $lambdaPerMs=0.05, $repetition=3
+Assigned runID=MinorSlot_D20_contiguous-13-20261128-18:50:38-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801792   t=24017.910416666664   Elapsed: 0.425206s (0m 00s)
+     Speed:     ev/sec=1.1293e+07   simsec/sec=56486.3   ev/simsec=199.925
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=24017.910416666664s, event #4801792
+
+Calling finish() at end of Run #13...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #14...
+Scenario: $lambdaPerMs=0.05, $repetition=4
+Assigned runID=MinorSlot_D20_contiguous-14-20261128-18:50:38-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.5e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801671   t=24016.660416666664   Elapsed: 0.429308s (0m 00s)
+     Speed:     ev/sec=1.11854e+07   simsec/sec=55946.2   ev/simsec=199.931
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=24016.660416666664s, event #4801671
+
+Calling finish() at end of Run #14...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #15...
+Scenario: $lambdaPerMs=0.05, $repetition=5
+Assigned runID=MinorSlot_D20_contiguous-15-20261128-18:50:39-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4801857   t=24018.530416666664   Elapsed: 0.409241s (0m 00s)
+     Speed:     ev/sec=1.17338e+07   simsec/sec=58691.7   ev/simsec=199.923
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=24018.530416666664s, event #4801857
+
+Calling finish() at end of Run #15...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #16...
+Scenario: $lambdaPerMs=0.05, $repetition=6
+Assigned runID=MinorSlot_D20_contiguous-16-20261128-18:50:39-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.4e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4798003   t=23979.980416666664   Elapsed: 0.419605s (0m 00s)
+     Speed:     ev/sec=1.1435e+07   simsec/sec=57151.1   ev/simsec=200.084
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=23979.980416666664s, event #4798003
+
+Calling finish() at end of Run #16...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #17...
+Scenario: $lambdaPerMs=0.05, $repetition=7
+Assigned runID=MinorSlot_D20_contiguous-17-20261128-18:50:39-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 4e-06s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800381   t=24003.780416666664   Elapsed: 0.420182s (0m 00s)
+     Speed:     ev/sec=1.14247e+07   simsec/sec=57128.2   ev/simsec=199.984
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=24003.780416666664s, event #4800381
+
+Calling finish() at end of Run #17...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #18...
+Scenario: $lambdaPerMs=0.05, $repetition=8
+Assigned runID=MinorSlot_D20_contiguous-18-20261128-18:50:40-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 2.5e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4798227   t=23982.230416666664   Elapsed: 0.416053s (0m 00s)
+     Speed:     ev/sec=1.15335e+07   simsec/sec=57646.1   ev/simsec=200.074
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=23982.230416666664s, event #4798227
+
+Calling finish() at end of Run #18...
+
+Preparing for running configuration MinorSlot_D20_contiguous, run #19...
+Scenario: $lambdaPerMs=0.05, $repetition=9
+Assigned runID=MinorSlot_D20_contiguous-19-20261128-18:50:40-80
+Setting up network "dect2020scheduledaccess.FixedSlotNetwork"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3.3e-05s (0m 00s)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 3   present: 3   in FES: 2
+** Event #4800323   t=24003.220416666668   Elapsed: 0.424493s (0m 00s)
+     Speed:     ev/sec=1.13094e+07   simsec/sec=56550.5   ev/simsec=199.987
+     Messages:  created: 3   present: 3   in FES: 2
+
+<!> Simulation stopped with endSimulation() -- in module (FixedSlotQueue) FixedSlotNetwork.queue (id=2), at t=24003.220416666668s, event #4800323
+
+Calling finish() at end of Run #19...
+
+Run statistics: total 20, successful 20
+
+End.
+Exported 2700 scalars, 1800 parameters
+Verified 100 complete OMNeT++ runs across 10 configuration groups.
+D=6, contiguous, load=0.2: 4.427945 +/- 0.001549 ms
+D=6, contiguous, load=0.5: 5.084618 +/- 0.003488 ms
+D=6, distributed, load=0.2: 1.978954 +/- 0.001492 ms
+D=6, distributed, load=0.5: 2.915864 +/- 0.004404 ms
+D=10, contiguous, load=0.2: 5.323187 +/- 0.002560 ms
+D=10, contiguous, load=0.5: 6.909159 +/- 0.008743 ms
+D=10, distributed, load=0.2: 3.541242 +/- 0.002983 ms
+D=10, distributed, load=0.5: 5.415062 +/- 0.008807 ms
+D=20, contiguous, load=0.2: 6.665817 +/- 0.005967 ms
+D=20, contiguous, load=0.5: 10.413457 +/- 0.017614 ms
