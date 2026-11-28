@@ -4,6 +4,7 @@ TRIGGER="${1:-revision-smoke}"
 # GitHub Actions .run triggers carry a unique date suffix; normalize to a
 # stable experiment mode before selecting config and output file names.
 case "$TRIGGER" in
+    revision-minor-slot-placement*) MODE=revision-minor-slot-placement ;;
     revision-second-round*) MODE=revision-second-round ;;
     revision-final-physical*) MODE=revision-final-physical ;;
     revision-final-saturation*) MODE=revision-final-saturation ;;
@@ -21,6 +22,7 @@ cd "$(dirname "$0")"
 mkdir -p simulations/results_revision ci_results
 cd simulations
 case "$MODE" in
+  revision-minor-slot-placement) configs=() ;;
   revision-second-round) configs=() ;;
   revision-final-physical) configs=() ;;
   revision-final-saturation) configs=() ;;
@@ -34,6 +36,21 @@ case "$MODE" in
   revision-full) configs=(Revision_D6 Revision_D10 Revision_D20 Revision_Tail Revision_Distributed Revision_Overhead Revision_Traffic_Poisson Revision_Traffic_Periodic Revision_Traffic_Synchronized Revision_Traffic_Bursty Revision_DimensioningD6 Revision_DimensioningD10 Revision_DimensioningD20 Revision_Trade) ;;
   *) echo "Unknown revision mode: $MODE" >&2; exit 2 ;;
 esac
+# Minor-revision slot-placement audit; preserve all previous output files.
+if [[ "$MODE" == "revision-minor-slot-placement" ]]; then
+    rm -rf results_minor_slot_placement
+    mkdir -p results_minor_slot_placement
+    for cfg in MinorSlot_D6_contiguous MinorSlot_D6_distributed \
+               MinorSlot_D10_contiguous MinorSlot_D10_distributed MinorSlot_D20_contiguous; do
+        echo "=== MINOR REVISION SLOT PLACEMENT: $cfg ==="
+        ../src/dect2020_sa -u Cmdenv -n ../src -f minor_slot_placement.ini -c "$cfg"
+    done
+    opp_scavetool x results_minor_slot_placement/*.sca -F CSV-R -o ../ci_results/revision-minor-slot-placement_scalars.csv
+    cd ..
+    python3 minor_slot_placement_post.py
+    echo "revision-minor-slot-placement PASS" > ci_results/revision-minor-slot-placement_status.txt
+    exit 0
+fi
 # Independent response to second-round review, isolated from first-round data.
 if [[ "$MODE" == "revision-second-round" ]]; then
     rm -rf results_revision_second_round
