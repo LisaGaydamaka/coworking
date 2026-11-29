@@ -1,0 +1,10 @@
+{'placement': '{1} / {1}', 'states': 0, 'status': 'memory infeasible'}
+{'placement': '{1} / {2}', 'states': 5304, 'cut': 7, 'iterations': 165, 'max_population': 15, 'T_lo': 48.54004440613192, 'T_hi': 48.54151464018791, 'P_loss_lo': 1.8305063295025845e-06, 'P_loss_hi': 3.4823673115738627e-06, 'overflow_probability_upper': 1.934423365144782e-07, 'tail_time_upper': 0.00011294673033060663, 'roundoff_relative_bound': 2.8199664825478976e-12, 'status': 'feasible'}
+{'placement': '{1} / {1,2}', 'states': 0, 'status': 'memory infeasible'}
+{'placement': '{2} / {1}', 'states': 0, 'status': 'memory infeasible'}
+{'placement': '{2} / {2}', 'states': 0, 'status': 'memory infeasible'}
+{'placement': '{2} / {1,2}', 'states': 91317, 'cut': 7, 'iterations': 171, 'max_population': 11, 'T_lo': 40.946508759313005, 'T_hi': 40.94857908727697, 'P_loss_lo': 2.7255410080544896e-07, 'P_loss_hi': 3.331294591089714e-06, 'overflow_probability_upper': 3.4642726114568424e-07, 'tail_time_upper': 0.00021123697578831222, 'roundoff_relative_bound': 4.099520722888883e-11, 'status': 'feasible'}
+{'placement': '{1,2} / {1}', 'states': 0, 'status': 'memory infeasible'}
+{'placement': '{1,2} / {2}', 'states': 0, 'status': 'memory infeasible'}
+{'placement': '{1,2} / {1,2}', 'states': 91317, 'cut': 7, 'iterations': 170, 'max_population': 11, 'T_lo': 40.5391343425159, 'T_hi': 40.54108194839625, 'P_loss_lo': 2.593115536952556e-07, 'P_loss_hi': 3.138876269251701e-06, 'overflow_probability_upper': 3.258078687689337e-07, 'tail_time_upper': 0.00019850967517462116, 'roundoff_relative_bound': 4.0992764738234655e-11, 'status': 'feasible'}
+CERTIFIED GLOBAL OPTIMUM {'placement': '{1,2} / {1,2}', 'states': 91317, 'cut': 7, 'iterations': 170, 'max_population': 11, 'T_lo': 40.5391343425159, 'T_hi': 40.54108194839625, 'P_loss_lo': 2.593115536952556e-07, 'P_loss_hi': 3.138876269251701e-06, 'overflow_probability_upper': 3.258078687689337e-07, 'tail_time_upper': 0.00019850967517462116, 'roundoff_relative_bound': 4.0992764738234655e-11, 'status': 'feasible'}
