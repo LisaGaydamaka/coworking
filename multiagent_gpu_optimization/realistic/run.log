@@ -1,0 +1,10 @@
+{1} / {1} 0   memory infeasible
+{1} / {2} 175 41.724527515623066 0.0729529475585847 feasible
+{1} / {1,2} 0   memory infeasible
+{2} / {1} 0   memory infeasible
+{2} / {2} 0   memory infeasible
+{2} / {1,2} 19 35.11787919653874 0.09783384252690336 feasible
+{1,2} / {1} 0   memory infeasible
+{1,2} / {2} 0   memory infeasible
+{1,2} / {1,2} 19 34.825741844273125 0.09709436945263858 feasible
+BEST {'placement': '{1,2} / {1,2}', 'states': 19, 'T': 34.825741844273125, 'P_loss': 0.09709436945263858, 'P_in': 0.0038622909784499088}
