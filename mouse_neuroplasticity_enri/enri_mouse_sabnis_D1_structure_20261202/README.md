@@ -1,0 +1,9 @@
+# Experiment 1: external comparison of D1 motor factor structure
+
+Compare RUDN baseline with Sabnis B6 (509 unique mice) and DO (313 unique mice). No pooling, one initial video visit per animal; same-age rows aggregated by median. RUDN main 52 observed baseline, 54 sensitivity. Read original processed matrix and original D1 loadings/scores from sibling components in the same logical project without modifying them. Sabnis original CSV pinned to 600f7bd6b5283ae8c8c8b6b5ec8c1915cfb70047, verified Git blob.
+
+Primary panel: speed (average vs median), center time, supported and unsupported rearing (T5 proxies). Five-feature sensitivity includes distance (scale discrepancy between B6 and DO; no raw pooling). Rearing T20 and T55 sensitivity. Age/sex/diet-adjusted rank-residual correlations within external strains only; no age matching to RUDN. These are approximate feature correspondences, not protocol-equivalent measurements.
+
+Spearman correlations, parallel analysis (500 permutations, ordinary and SMC common-factor eigenvalues), MINRES one-factor diagnostic; two-factor Oblimin only in five-feature panel (four-feature two-factor model is underidentified). Independent mouse bootstrap (200 replicates in primary and distance panels; 100 sensitivity), loadings confidence intervals and factor congruence, residual fit. Compare original restricted D1 loadings separately from score weights; assess reduced formula versus original D1 scores on RUDN baseline and later visits descriptively, not independent validation.
+
+Outputs: results/REPORT.md, CSV tables, heatmaps and loading plots. This tests the shared motor structure, not the full original D1 formula or prognostic validity. No coefficient replacement based on this analysis alone. Run using existing .run workflow and tested Python 3.12/3.11 environment.
