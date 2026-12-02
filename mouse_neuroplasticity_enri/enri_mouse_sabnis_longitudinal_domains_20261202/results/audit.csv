@@ -1,0 +1,10 @@
+cohort,stage,rows,details,mice,pairs
+DO_clinical,published_FI_check,351.0,CFI/FIs differs from NFI by >1e-6: 0,,
+DO_clinical,metadata_conflict,,,0.0,
+DO_clinical,eligible,291.0,input=500; same_visit_extra_rows=3; interval_weeks_min_median_max=3.00/13.71/36.86,107.0,184.0
+B6_video,video_age_date_conflict,,AgedB6-0683;AgedB6-0842,2.0,
+B6_video,metadata_conflict,,,0.0,
+B6_video,eligible,226.0,input=639; same_visit_extra_rows=1; interval_weeks_min_median_max=20.00/26.00/75.00,106.0,120.0
+DO_video,video_age_date_conflict,,,0.0,
+DO_video,metadata_conflict,,,0.0,
+DO_video,eligible,291.0,input=500; same_visit_extra_rows=3; interval_weeks_min_median_max=3.00/14.00/37.29,107.0,184.0
