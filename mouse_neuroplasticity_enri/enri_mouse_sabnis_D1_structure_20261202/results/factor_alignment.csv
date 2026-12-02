@@ -1,0 +1,13 @@
+panel,cohort_a,cohort_b,factor_a,factor_b,abs_congruence
+distance5,RUDN,B6,1,2,0.6517786690228908
+distance5,RUDN,B6,2,1,0.7862206930508724
+distance5,RUDN,DO,1,1,0.8656756880759026
+distance5,RUDN,DO,2,2,0.9035034550640175
+distance5,B6,DO,1,2,0.9137199249987998
+distance5,B6,DO,2,1,0.8248678507353279
+main4,original_D1_restricted_loadings,RUDN,1,1,0.9943915059418255
+main4,original_D1_restricted_loadings,B6,1,1,0.9720542324483404
+main4,original_D1_restricted_loadings,DO,1,1,0.908100427392138
+distance5,original_D1_restricted_loadings,RUDN,1,1,0.9937021845114177
+distance5,original_D1_restricted_loadings,B6,1,1,0.9705827808501352
+distance5,original_D1_restricted_loadings,DO,1,1,0.8593607144613781
