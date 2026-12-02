@@ -1,0 +1,197 @@
+{
+  "raw_rows": 273,
+  "unique_mice": 272,
+  "duplicate_policy": "earliest measurement per mouse",
+  "components": [
+    "Integument_score",
+    "Musculoskeletal_score",
+    "Vestibular_score",
+    "Ocular_score",
+    "Digestive_score",
+    "Respiratory_score",
+    "Discomfort_score",
+    "Temperature_score",
+    "Weight_score"
+  ],
+  "common_pa_k": 2,
+  "pca_pa_k": 2,
+  "models": {
+    "1": {
+      "k": 1,
+      "n": 272,
+      "rmse": 0.07809922967560341,
+      "communality_min": 0.0024520754371221663,
+      "communality_max": 0.3371510190662167,
+      "items_ge_04": [
+        6
+      ],
+      "bootstrap": {
+        "success": 200,
+        "requested": 200,
+        "median_congruence": [
+          0.9867721793545307
+        ],
+        "p05_congruence": [
+          0.9559438854972162
+        ],
+        "fraction_ge_085": [
+          1.0
+        ]
+      }
+    },
+    "2": {
+      "k": 2,
+      "n": 272,
+      "rmse": 0.040117183398042135,
+      "communality_min": 0.007271514198329456,
+      "communality_max": 0.5840722975559327,
+      "items_ge_04": [
+        2,
+        2
+      ],
+      "bootstrap": {
+        "success": 500,
+        "requested": 500,
+        "median_congruence": [
+          0.9729383435807971,
+          0.9762931839676692
+        ],
+        "p05_congruence": [
+          0.9232177712522178,
+          0.9096539156650848
+        ],
+        "fraction_ge_085": [
+          0.994,
+          0.99
+        ]
+      }
+    },
+    "3": {
+      "k": 3,
+      "n": 272,
+      "rmse": 0.04895149135415938,
+      "communality_min": 0.007734861489760753,
+      "communality_max": 0.9968955450279021,
+      "items_ge_04": [
+        2,
+        1,
+        2
+      ],
+      "bootstrap": {
+        "success": 200,
+        "requested": 200,
+        "median_congruence": [
+          0.9297329568009391,
+          0.40670831361025706,
+          0.8977622970707546
+        ],
+        "p05_congruence": [
+          0.8158121421630173,
+          0.03575986098111371,
+          0.7129386074227321
+        ],
+        "fraction_ge_085": [
+          0.9,
+          0.345,
+          0.75
+        ]
+      }
+    }
+  },
+  "subgroups": {
+    "WT": {
+      "k": 2,
+      "n": 175,
+      "rmse": 0.052107435504186096,
+      "communality_min": 0.005260247486146994,
+      "communality_max": 0.4133354692623185,
+      "items_ge_04": [
+        4,
+        3
+      ],
+      "pa_k": 2,
+      "pca_pa_k": 2,
+      "congruence_to_all": [
+        0.8449228407919334,
+        0.926413131920416
+      ],
+      "bootstrap": {
+        "success": 249,
+        "requested": 250,
+        "median_congruence": [
+          0.9464740944136318,
+          0.9226011329853221
+        ],
+        "p05_congruence": [
+          0.6886861193745236,
+          0.7481729810411849
+        ],
+        "fraction_ge_085": [
+          0.8755020080321285,
+          0.7991967871485943
+        ]
+      }
+    },
+    "3xTg_AD": {
+      "k": 2,
+      "n": 97,
+      "rmse": 0.04407918337448528,
+      "communality_min": 0.06609629089395246,
+      "communality_max": 0.9804814358391398,
+      "items_ge_04": [
+        4,
+        1
+      ],
+      "pa_k": 2,
+      "pca_pa_k": 2,
+      "congruence_to_all": [
+        0.9103223428926724,
+        0.8197381537927868
+      ],
+      "bootstrap": {
+        "success": 250,
+        "requested": 250,
+        "median_congruence": [
+          0.9664386550179189,
+          0.9575307409032272
+        ],
+        "p05_congruence": [
+          0.7723390778184414,
+          0.5999713452097009
+        ],
+        "fraction_ge_085": [
+          0.892,
+          0.84
+        ]
+      }
+    }
+  },
+  "survival": {
+    "n": 245,
+    "events": 42,
+    "censored": 203,
+    "same_day_events_or_censorings": 21,
+    "penalizer": 0.05,
+    "cv": "5 folds x 10 repeats, stratified by event; identical folds; training-only scaling, PA and EFA; common-factor PA 100 permutations/fold; when zero factors, domains model identical to baseline",
+    "time_origin": "age at FI; follow-up days",
+    "cv_mean_cindex": {
+      "age_sex_genotype": 0.5763504681051568,
+      "base_FI": 0.6019600101297393,
+      "base_FI_domains": 0.591852422264325,
+      "base_domains": 0.5901080681921983
+    },
+    "cv_successful_folds": {
+      "age_sex_genotype": 50,
+      "base_FI": 50,
+      "base_FI_domains": 50,
+      "base_domains": 50
+    },
+    "mean_paired_delta_domains_minus_FI": -0.011851941937541067,
+    "mean_paired_delta_FI_domains_minus_FI": -0.010107587865414358,
+    "fold_k_counts": {
+      "2": 46,
+      "3": 3,
+      "4": 1
+    }
+  }
+}
