@@ -101,7 +101,7 @@ def panel(tag,cols,frames,adjusted=False,boot=200,allow_two=False):
             ii=rng.integers(0,len(x),len(x))
             try:
                 # For adjusted panels this resamples the fixed residual ranks.
-                rr=corr(x[ii]); l=fit(rr,1)[0][:,0]
+                rr=corr(x[ii] if adjusted else rankdata(x[ii],axis=0)); l=fit(rr,1)[0][:,0]
                 if l@L<0:l=-l
                 draws.append(l)
             except (ValueError,np.linalg.LinAlgError): pass
